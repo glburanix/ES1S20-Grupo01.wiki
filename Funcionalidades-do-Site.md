@@ -1,0 +1,1 @@
+Pagina voltada para explicar as funções do sistema. 

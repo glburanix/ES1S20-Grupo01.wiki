@@ -1,0 +1,1 @@
+Pagina para gerenciamento e praticidade tanto para usuários da academia quanto para seus administradores.  

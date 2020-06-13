@@ -13,9 +13,9 @@
 
 ## 3. Vantagens da utilização de um Docker:
 > * Tudo depende do contexto do projeto que se pretende realizar, a principal diferença entre um Docker e uma sistema de VM é relativa ao consumo de recursos e espeço utilizado, que gera algumas vantagens na utilização do Docker: 
->  Velocidade;
-> Rapidez no Boot;
-> Economia de Recursos;
-> Entendimento dos processos do container como sendo realizados dentro do sistema host;
-> Possibilidade de fazer o upload de vários containers simultaneamente, o que consome menos recursos do hardware virtual ou físico.
+> * Velocidade;
+> * Rapidez no Boot;
+> * Economia de Recursos;
+> * Entendimento dos processos do container como sendo realizados dentro do sistema host;
+> * Possibilidade de fazer o upload de vários containers simultaneamente, o que consome menos recursos do hardware virtual ou físico.
 

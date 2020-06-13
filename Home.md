@@ -6,5 +6,5 @@ Pagina para gerenciamento e praticidade tanto para usuários da academia quanto 
 
 ***
 ## Arquitetura do Projeto
-**** Linguagem Utilizada
+**** Linguagem Utilizada ****
 Foi utilizado HTML para desenvolver as partes visuais do projeto e PHP para a parte lógica.

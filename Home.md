@@ -5,7 +5,7 @@
 Pagina para gerenciamento e praticidade tanto para usuários da academia quanto para seus administradores.
 
 ***
-## www.Arquitetura do Projeto
+## Arquitetura do Projeto
 ### Linguagem
 Foi utilizado HTML para desenvolver as partes visuais do projeto e PHP para a parte lógica. O PHP foi escolhido devido a sua simplicidade de codificação e amplas possibilidades de desenvolvimento. 
 ### Servidor

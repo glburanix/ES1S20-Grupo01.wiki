@@ -19,3 +19,5 @@
 > * Entendimento dos processos do container como sendo realizados dentro do sistema host;
 > * Possibilidade de fazer o upload de vários containers simultaneamente, o que consome menos recursos do hardware virtual ou físico.
 
+![](https://cdnstatic8.com/guilhermeteles.com.br/wp-content/uploads/2019/02/cont1.png)
+

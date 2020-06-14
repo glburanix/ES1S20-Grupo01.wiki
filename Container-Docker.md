@@ -18,6 +18,14 @@
 > * Economia de Recursos;
 > * Entendimento dos processos do container como sendo realizados dentro do sistema host;
 > * Possibilidade de fazer o upload de vários containers simultaneamente, o que consome menos recursos do hardware virtual ou físico.
+> * Padronização e Replicação;
+
+## 4. Como o Docker funciona?
+> * O container veio para resolver problemas como aplicações que utilizam ERPs e CRMs, projetos que iniciam como algo simples e se tornam ineficientes com o tempo devido ao fato de um código-fonte monolítico. O container resolve isso em duas etapas, primeiro desagregando o aplicativo em componentes menores conhecidos como microsserviços, o que já aumenta a eficiência operacional da arquitetura, e depois ele encapsula os componentes em um pacote único e leve, isso permiti executar os app com consistência independente do ambiente.
+> * Já o Docker faz a comunicação entre o cliente e o servidor por meio de um API, ele utiliza de alguns recursos para administrar os containers e também os limitar.
 
 ![](https://cdnstatic8.com/guilhermeteles.com.br/wp-content/uploads/2019/02/cont1.png)
+
+## 5. Por que o Docker vem se tornando uma tendência?
+> * Diferente das VM, que exigem o hypervisor, que é substituído pelo Docker engine,  e um SO hospedeiro que exige espaço e custo de manutenção, faz com que o Docker seja mais atraente devido a sua estrutura mais portátil e leve, devido ao fato de seus containers compartilharem o mesmo SO da hospedagem, fazendo com que apenas os processos sejam executados isoladamente resultando num baixo custo de manutenção e espaço.
 

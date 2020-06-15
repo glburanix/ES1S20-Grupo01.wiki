@@ -30,4 +30,4 @@
 > * Diferente das VM, que exigem o hypervisor, que é substituído pelo Docker engine,  e um SO hospedeiro que exige espaço e custo de manutenção, faz com que o Docker seja mais atraente devido a sua estrutura mais portátil e leve, devido ao fato de seus containers compartilharem o mesmo SO da hospedagem, fazendo com que apenas os processos sejam executados isoladamente resultando num baixo custo de manutenção e espaço.
 
 ## 6. Qual a utilidade do Docker nesse projeto?
-> * Como se trata de um aplicativo para web e o docker como explicado acima é um recurso para virtualização não há porque utiliza-lo levando em conta que um app web, não necessita de algo muito complexo para poder executalo.
+> * Como se trata de um aplicativo para web e o docker como explicado acima é um recurso para virtualização não há porque utiliza-lo levando em conta que um app web não necessita de grandes recursos para poder executalo. O Docker é algo mais recomendado e visado para grandes projetos e mais complexos devido ao fato de se tratar de um recurso de virtualização.
